@@ -1,0 +1,68 @@
+D:\c-sharp\pharmacy\bin\Debug\Pharmacy.accdb
+D:\c-sharp\pharmacy\bin\Debug\pharmacy.exe.config
+D:\c-sharp\pharmacy\bin\Debug\pharmacy.exe
+D:\c-sharp\pharmacy\bin\Debug\pharmacy.pdb
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.csprojAssemblyReference.cache
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form1.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form2.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form3.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form4.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form5.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form6.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Form7.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.Properties.Resources.resources
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.csproj.GenerateResource.cache
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.csproj.CoreCompileInputs.cache
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.exe
+D:\c-sharp\pharmacy\obj\Debug\pharmacy.pdb
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\bin\Debug\Pharmacy.accdb
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.csprojAssemblyReference.cache
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form1.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form2.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form3.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form4.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form5.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form6.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Form7.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.Properties.Resources.resources
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.csproj.GenerateResource.cache
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.csproj.CoreCompileInputs.cache
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.exe
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\obj\Debug\pharmacy.pdb
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\bin\Debug\pharmacy.exe.config
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\bin\Debug\pharmacy.exe
+D:\daneshgah\term 5\tarahi shey gara\ارائه\pharmacy\bin\Debug\pharmacy.pdb
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\bin\Debug\Pharmacy.accdb
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.exe.config
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.exe
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.pdb
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.AssemblyReference.cache
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form1.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form2.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form3.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form4.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form5.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form6.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form7.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Properties.Resources.resources
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.GenerateResource.cache
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.CoreCompileInputs.cache
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.exe
+C:\Users\win_10\Desktop\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.pdb
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\bin\Debug\Pharmacy.accdb
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.exe.config
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.exe
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\bin\Debug\pharmacy.pdb
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.AssemblyReference.cache
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form1.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form2.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form3.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form4.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form5.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form6.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Form7.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.Properties.Resources.resources
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.GenerateResource.cache
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.csproj.CoreCompileInputs.cache
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.exe
+C:\Users\win_10\Downloads\سیستم مدیریت داروخانه\pharmacy\obj\Debug\pharmacy.pdb
